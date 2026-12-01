@@ -2,9 +2,9 @@
 Contributors: svenl77, themekraft, buddyforms, gfirem
 Tags: custom login, login form, restrict content, private network, members only
 Requires at least: 5.9
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.1.17-beta.1
+Stable tag: 1.1.17
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -78,6 +78,11 @@ Yes. BuddyForms Custom Login lets you turn your WordPress site into a private ne
 
 
 == Changelog ==
+= 1.1.17 - 1 Dec 2026 =
+* Fixed a PHP warning about an undefined redirect page setting when users log in.
+* Rewrote the plugin description.
+* Tested up to WordPress 7.2.
+
 = 1.1.16 - 18 Nov 2026 =
 * Fixed the login page when BuddyForms is inactive: it no longer redirects to the custom login page, which could not show the login form. The plugin shows a notice instead.
 * BuddyForms is now declared as a required plugin.
